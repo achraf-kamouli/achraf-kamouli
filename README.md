@@ -1,8 +1,8 @@
 <div align="center">
 
-<a>
+<div>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C6FF&height=200&section=header&text=Achraf%20Kamouli&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18" width="100%" />
-</a>
+</div>
 
 <a href="https://achraf-ten.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/achraf-kamouli-91a250439/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
